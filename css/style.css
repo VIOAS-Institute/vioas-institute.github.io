@@ -71,16 +71,16 @@ body {
 
 #main-nav {
     background-color: #1B4965;
-    border-top: 0.75px solid #143a52;
-    border-bottom: 0.75px solid #143a52;
+    border-top: 0.75px solid #113246;
+    border-bottom: 0.75px solid #113246;
 
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 25px;
 
-    padding: 0px 15px;
-    height: 35px;
+    padding: 2px 15px;
+    height: 40px;
 
     font-size: 15px;
     font-family: Arial, Helvetica, sans-serif;
@@ -91,7 +91,12 @@ body {
     color:white;
     text-decoration: none;
 
-    padding: 5px 10px;
+    padding: 8px 12px;
+
+    border-right: 1px solid #113246;
+    border-left: 1px solid #113246;
+    background-color:#34809b;
+    border-radius: 5px;
 }
 
 #main-nav a:hover {
